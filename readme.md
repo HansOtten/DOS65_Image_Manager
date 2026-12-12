@@ -47,9 +47,7 @@ The first step to read the files on the PC is to load the HxC2001 image file (`.
 > [!NOTE]
 > The program assumes the floppy image was formatted on the DOS65 system as double sided, double density, 80 tracks, interleave factor 3. This gives 32 sectors per track (16 per side). Other formats will either crash the program or, hopefully, tell you they are not supported!
 
-With the help of the DOS65 file system documentation and some experiments, I wrote a program to show the directory of DOS65 floppy images and extract their files. DOS65ImageManager is written in platform-independent Lazarus/Free Pascal, so it runs on Windows and on a Linux desktop. Build it yourself from the sources in this repository; a Windows executable is included in the [v1.3 archive](http://retro.hansotten.nl/uploads/dos65/DOS65ImageManagerv13.zip).
-
-Andrew Gregory wrote a document about the DOS65 file system while implementing his solid state silicon disc system. I updated it when I wrote this program, as it was incomplete in some TrackSectorList details. [Read the updated document (PDF, zipped)](http://retro.hansotten.nl/uploads/dos65/discv11.zip).
+With the help of the DOS65 file system documentation and some experiments, I wrote a program to show the directory of DOS65 floppy images and extract their files. DOS65ImageManager is written in platform-independent Lazarus/Free Pascal, so it runs on Windows and on a Linux desktop. Build it yourself from the sources in this repository
 
 The program lets you inspect the contents of a floppy image. After loading the directory, you can extract one or all files to a directory on the PC. It only reads images; it does not write them!
 
