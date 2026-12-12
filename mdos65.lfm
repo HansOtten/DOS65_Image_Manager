@@ -1,0 +1,113 @@
+object MainForm: TMainForm
+  Left = 597
+  Height = 481
+  Top = 331
+  Width = 735
+  Caption = 'DOS Image manager'
+  ClientHeight = 461
+  ClientWidth = 735
+  Color = clForm
+  Menu = MainMenu
+  OnCreate = FormCreate
+  LCLVersion = '1.6.0.4'
+  object Infomemo: TMemo
+    Left = 0
+    Height = 402
+    Top = 0
+    Width = 735
+    Color = clForm
+    Font.CharSet = ANSI_CHARSET
+    Font.Height = -16
+    Font.Name = 'Courier New'
+    Font.Pitch = fpFixed
+    Font.Quality = fqDraft
+    Lines.Strings = (
+      'Infomemo'
+    )
+    OnChange = InfomemoChange
+    ParentFont = False
+    ReadOnly = True
+    ScrollBars = ssAutoVertical
+    TabOrder = 0
+  end
+  object Savenumber: TEdit
+    Left = 152
+    Height = 23
+    Hint = ' '
+    Top = 422
+    Width = 40
+    OnExit = SavenumberExit
+    TabOrder = 1
+  end
+  object Bnumber: TLabel
+    Left = 24
+    Height = 15
+    Top = 422
+    Width = 117
+    Caption = 'Number of file to save'
+    ParentColor = False
+  end
+  object MainMenu: TMainMenu
+    left = 680
+    top = 416
+    object MFiles: TMenuItem
+      Caption = 'File'
+      object MOpenImage: TMenuItem
+        Caption = 'Open image'
+        OnClick = MOpenImageClick
+      end
+      object MSaveOneFile: TMenuItem
+        Caption = 'Save one file'
+        OnClick = MSaveOneFileClick
+      end
+      object MSaveAllFiles: TMenuItem
+        Caption = 'Save all files'
+        OnClick = MSaveAllFilesClick
+      end
+      object MCLose: TMenuItem
+        Caption = 'Close'
+        OnClick = MCLoseClick
+      end
+      object MExit: TMenuItem
+        Caption = 'Exit'
+        OnClick = MExitClick
+      end
+    end
+    object MImage: TMenuItem
+      Caption = 'Image'
+      object MImageInfo: TMenuItem
+        Caption = 'Image info'
+        OnClick = MImageInfoClick
+      end
+      object ShowDirectory: TMenuItem
+        Caption = 'Load directory'
+        OnClick = ShowDirectoryClick
+      end
+    end
+    object MOptions: TMenuItem
+      Caption = 'Options'
+      OnClick = MOptionsClick
+    end
+    object MAbout: TMenuItem
+      Caption = 'About'
+      OnClick = MaboutClick
+    end
+  end
+  object OpenImage: TOpenDialog
+    Title = 'Open DOS 65 Image'
+    FileName = 'D:\myfiles\lazarus projects\dos65imagemanager\Imagefilename.img'
+    Filter = 'DOS65 image files|*.img'
+    InitialDir = 'D:\myfiles\lazarus projects\dos65imagemanager\'
+    left = 544
+    top = 416
+  end
+  object SelectFilesDirectory: TSelectDirectoryDialog
+    Title = 'Select Directory to store files'
+    left = 624
+    top = 416
+  end
+  object SelectSaveFile: TSaveDialog
+    left = 584
+    top = 416
+  end
+end
